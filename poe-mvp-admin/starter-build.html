@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Starter Build Finder - PoEForge.tools</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <h1>Starter Build Finder</h1>
+  <a href="index.html">Home</a>
+</header>
+<main>
+  <section>
+    <h2>Static Starter Build</h2>
+    <label>Class:
+      <select id="class">
+        <option>Marauder</option>
+        <option>Ranger</option>
+        <option>Witch</option>
+        <option>Duelist</option>
+      </select>
+    </label>
+    <label>Goal:
+      <select id="goal">
+        <option>Mapping</option>
+        <option>Bossing</option>
+      </select>
+    </label>
+    <button onclick="selectBuild()">Find Build</button>
+    <h3>Recommended Build: <span id="result">None</span></h3>
+  </section>
+
+  <section id="ai-builder">
+    <h2>AI Build Generator</h2>
+    <label>Class:
+      <select id="aiClass">
+        <option>Marauder</option>
+        <option>Ranger</option>
+        <option>Witch</option>
+        <option>Duelist</option>
+      </select>
+    </label>
+    <label>Goal:
+      <select id="aiGoal">
+        <option>Bossing</option>
+        <option>Mapping</option>
+      </select>
+    </label>
+    <label>Budget:
+      <select id="aiBudget">
+        <option>Low</option>
+        <option>Mid</option>
+        <option>High</option>
+      </select>
+    </label>
+    <button onclick="generateBuild()">Generate Build</button>
+    <pre id="aiResult"></pre>
+  </section>
+</main>
+<script src="js/build.js"></script>
+<script src="js/ai.js"></script>
+</body>
+</html>

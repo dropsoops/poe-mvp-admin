@@ -1,0 +1,1 @@
+function selectBuild(){document.getElementById('result').innerText='Earthquake Marauder'}
